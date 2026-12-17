@@ -1,0 +1,68 @@
+{
+  "environment": {
+    "os": "Darwin",
+    "arch": "arm64",
+    "python": "3.13.9",
+    "sqlite": "3.51.0"
+  },
+  "fixture": {
+    "parts": 9000,
+    "cycle_events": 18000,
+    "alarm_edges": 32000,
+    "shuffle_seed": 1729,
+    "storage": "fresh temporary SQLite file per round"
+  },
+  "verified_each_round": {
+    "accepted": 50000,
+    "replay_duplicates": 50000,
+    "events_after_replay": 50000,
+    "raw_events_unchanged": true,
+    "outbox_rows_before_and_after": 9000,
+    "metrics_unchanged": true,
+    "stations": {
+      "GLUE": {
+        "good": 9000,
+        "total": 9000,
+        "downtime_s": 44000,
+        "oee": 0.5999476236201602
+      },
+      "FIT": {
+        "good": 9000,
+        "total": 9000,
+        "downtime_s": 44000,
+        "oee": 0.6856544269944688
+      }
+    }
+  },
+  "rounds_s": [
+    {
+      "ingest": 0.810328,
+      "summarize": 0.201417,
+      "shuffled_replay": 0.377286,
+      "recompute": 0.148342
+    },
+    {
+      "ingest": 0.785361,
+      "summarize": 0.197402,
+      "shuffled_replay": 0.342169,
+      "recompute": 0.15298
+    },
+    {
+      "ingest": 0.783419,
+      "summarize": 0.198603,
+      "shuffled_replay": 0.359413,
+      "recompute": 0.153483
+    }
+  ],
+  "median_s": {
+    "ingest": 0.785361,
+    "summarize": 0.198603,
+    "shuffled_replay": 0.359413,
+    "recompute": 0.15298
+  },
+  "modbus_loopback": {
+    "rows_matched_in_order": 65537,
+    "disconnect_index": 65536,
+    "seconds": 2.21375
+  }
+}

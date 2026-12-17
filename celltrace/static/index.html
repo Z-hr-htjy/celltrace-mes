@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CellTrace · 玻璃装配线</title>
+<link rel="icon" href="/static/mark.svg">
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a href="#overview" class="brand"><img src="/static/mark.svg" alt="" width="32">CellTrace</a>
+  <nav>
+    <a href="#overview"><i data-icon="grid"></i>生产总览</a>
+    <a href="#trace"><i data-icon="scan"></i>单件追溯</a>
+    <a href="#quality"><i data-icon="db"></i>数据核对</a>
+  </nav>
+  <span class="sim"><b></b>本地仿真</span>
+</div></header>
+<main class="wrap">
+  <p id="error" hidden role="alert">读取失败，请检查本地服务并刷新页面。</p>
+  <section id="overview" hidden>
+    <div class="heading">
+      <div><h1>玻璃装配线<span class="line-id">L01</span></h1>
+      <div class="meta"><span id="date"></span><span>早班节选</span><span>UTC+8</span></div></div>
+      <div class="player">
+        <button id="play" aria-label="回放班次"></button>
+        <span>08:00</span><input type="range" aria-label="回放进度" id="range" min="60" max="7200" step="60" value="7200">
+        <output for="range" id="clock">10:00</output>
+        <button id="reset" title="回到班次末尾" aria-label="回到班次末尾"><i data-icon="end"></i></button>
+      </div>
+    </div>
+    <div id="kpis" class="kpis"></div>
+    <div class="panels">
+      <article class="chart">
+        <div class="row"><h2>工艺读数</h2>
+          <div class="switch"><button data-station="GLUE" aria-pressed="true">涂胶量</button><button data-station="FIT" aria-pressed="false">装配偏差</button></div>
+        </div>
+        <div class="legend" id="chart-legend"></div>
+        <div id="plot"></div><div id="tip" hidden></div>
+        <div class="chart-foot"><span>点击读数查看单件履历</span><span id="chart-count"></span></div>
+      </article>
+      <article>
+        <div class="row"><h2>设备综合效率</h2><span class="small">OEE</span></div>
+        <div id="oee"></div>
+      </article>
+      <article><div class="row"><h2>停机时间线</h2><span class="small">同工位重叠时段只计一次</span></div>
+        <div id="stops"></div>
+      </article>
+      <article><div class="row"><h2>异常读数</h2><a class="more" href="#trace">全部工件 <i data-icon="right"></i></a></div>
+        <div id="exceptions"></div>
+      </article>
+    </div>
+  </section>
+  <section id="trace" hidden>
+    <div class="heading">
+      <div><h1>单件追溯</h1><div class="meta">全部工件 · 最新结果，含后到记录</div></div>
+      <a class="action" href="/api/products.csv" download><i data-icon="download"></i>导出全部 CSV</a>
+    </div>
+    <div class="trace-grid">
+    <article class="parts">
+      <div class="filters">
+        <label><i data-icon="search"></i><input aria-label="搜索序列号或工单" placeholder="搜索序列号或工单" id="query" type="search" autocomplete="off"></label>
+        <select id="filter" aria-label="按结果筛选"><option value="all">全部结果</option><option value="first">一次通过</option><option value="fixed">返工通过</option><option value="repair">待返工</option><option value="gap">缺前序</option><option value="wait">待装配</option></select>
+      </div>
+      <div id="results"></div>
+      <div class="row paging"><span id="total"></span><div><button id="prev" aria-label="上一页"><i data-icon="left"></i></button><span id="page"></span><button id="next" aria-label="下一页"><i data-icon="right"></i></button></div></div>
+    </article>
+    <article id="details"></article>
+    </div>
+  </section>
+  <section id="quality" hidden>
+    <div class="heading"><div><h1>数据核对</h1><div class="meta">所有批次 · 采集、隔离与 MES 投递</div></div></div>
+    <div class="kpis" id="q-kpis"></div>
+    <div class="panels">
+      <article><h2>入库批次</h2><div id="batches"></div></article>
+      <article><div class="row"><h2>MES 投递</h2><span class="small">按消息版本统计</span></div><div id="delivery"></div></article>
+    </div>
+    <article class="rejects"><div class="row"><h2>隔离记录</h2><span class="small">展开查看原始内容</span></div><div id="rejects"></div></article>
+  </section>
+  <footer>CellTrace <span>·</span> 本地模拟工位与 MES <span>·</span> 只读监测</footer>
+</main>
+</body></html>
