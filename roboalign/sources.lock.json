@@ -1,0 +1,197 @@
+{
+  "checked_on": "2026-12-18",
+  "file_size_unit": "bytes, sum of Hugging Face file listing at pinned revision",
+  "format": "LeRobot v3.0",
+  "sources": [
+    {
+      "dataset": "lerobot/aloha_sim_transfer_cube_human",
+      "revision": "6a43d500f101255823a9d2b9dc244eeb01a2cd31",
+      "role": "simulation / controlled transfer task",
+      "total_bytes": 69883518,
+      "episodes": 50,
+      "steps": 20000,
+      "tasks": 1,
+      "fps": 50,
+      "video_keys": [
+        "observation.images.top"
+      ],
+      "video_size_wh": [
+        640,
+        480
+      ],
+      "state_dim": 14,
+      "action_dim": 14,
+      "split": {
+        "train": "0:50"
+      },
+      "data_parquet_rows": [
+        9200,
+        9200,
+        1600
+      ],
+      "episode_steps_min_median_max": [
+        400,
+        400,
+        400
+      ],
+      "episodes_at_least_5s": 50,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2419,
+          "sha256": "a2bdf429c1bc3858213bb4b7a748fa36a71536a5a1ff98861281853c3c2be1f2",
+          "hash_source": "computed"
+        },
+        {
+          "path": "README.md",
+          "bytes": 4138,
+          "sha256": "f02f2ae38c9b2bbfa181e2df133fb4500dac87a90d75346d7cbce7d5affccd9e",
+          "hash_source": "computed"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "bytes": 1043784,
+          "sha256": "8d02ba269356ed960741c3169e8106383b960583e9cd1e5960a0495580a9d6c2",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "data/chunk-000/file-001.parquet",
+          "bytes": 1031127,
+          "sha256": "511f9e17bdf1599772ea9cf81ad8da847363e7183924945f07f58f14b23dea3a",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "data/chunk-000/file-002.parquet",
+          "bytes": 186569,
+          "sha256": "b1c03ed840cd018748b51dc5c9a2d0cdf20cee051214725cfbef2742ca274b96",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "meta/episodes/chunk-000/file-000.parquet",
+          "bytes": 87704,
+          "sha256": "2a96dd73c97d073a43348b2160d4b68521b219e8e243f4928b916d9ec4b812c7",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "meta/info.json",
+          "bytes": 2676,
+          "sha256": "3fbcb7c176bed7cb429bc739d9d7451d1611551e7cb714e19b61a6453feedd85",
+          "hash_source": "computed"
+        },
+        {
+          "path": "meta/stats.json",
+          "bytes": 6984,
+          "sha256": "462ea852bacc026e084b8be4be50581b26f6d33aaa36f3511001b04d479e2fce",
+          "hash_source": "computed"
+        },
+        {
+          "path": "meta/tasks.parquet",
+          "bytes": 2370,
+          "sha256": "88e4da70baacabbc7f4f9ebfe2190a8e5310b3920a938457fc40b36c11e008f7",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "videos/observation.images.top/chunk-000/file-000.mp4",
+          "bytes": 67515747,
+          "sha256": "e16528b7da7dd433a60cb0e17c59689fc834be43fc0f0b24586377c833fcd0de",
+          "hash_source": "upstream_lfs"
+        }
+      ]
+    },
+    {
+      "dataset": "lerobot/droid_100",
+      "revision": "87301a2d2e99340e2010c9ef0f1d8e780b08aaf9",
+      "role": "real robot / multi-view external evaluation",
+      "total_bytes": 464033002,
+      "episodes": 100,
+      "steps": 32212,
+      "tasks": 47,
+      "fps": 15,
+      "video_keys": [
+        "observation.images.exterior_image_1_left",
+        "observation.images.exterior_image_2_left",
+        "observation.images.wrist_image_left"
+      ],
+      "video_size_wh": [
+        320,
+        180
+      ],
+      "state_dim": 7,
+      "action_dim": 7,
+      "split": {
+        "train": "0:100"
+      },
+      "data_parquet_rows": [
+        32212
+      ],
+      "episode_steps_min_median_max": [
+        13,
+        225,
+        1627
+      ],
+      "episodes_at_least_5s": 98,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2419,
+          "sha256": "a2bdf429c1bc3858213bb4b7a748fa36a71536a5a1ff98861281853c3c2be1f2",
+          "hash_source": "computed"
+        },
+        {
+          "path": "README.md",
+          "bytes": 6541,
+          "sha256": "153177e2fdbbab7f3bd77137b0411f29e591535c71c9c78adbe34d45a36ea3ab",
+          "hash_source": "computed"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "bytes": 2696695,
+          "sha256": "8ce5831e998d9e9b1d743fe42f91dbb654e4172069354de50aa0de874b3bebc8",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "meta/episodes/chunk-000/file-000.parquet",
+          "bytes": 137686,
+          "sha256": "a22cd872be7140555b7f8dfa6c34ff64642b0308d933c9aa658a89b69746fbbb",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "meta/info.json",
+          "bytes": 3183,
+          "sha256": "6718973f1f5a5ca76cfdfdddafc177da83636d1a38e50aedca37c090991d5d78",
+          "hash_source": "computed"
+        },
+        {
+          "path": "meta/stats.json",
+          "bytes": 8229,
+          "sha256": "7664cee47785f38c67af4712de9bb86abbb169c1352e86c67dd7459a40b4ec77",
+          "hash_source": "computed"
+        },
+        {
+          "path": "meta/tasks.parquet",
+          "bytes": 3939,
+          "sha256": "c4c787266cddb69cf90814ff6cfb9da7478176f6a219090a1502d6ffa908a9bf",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "videos/observation.images.exterior_image_1_left/chunk-000/file-000.mp4",
+          "bytes": 174908873,
+          "sha256": "6ef76cd3ee4b7da229339ff9d4cec03c05b750ce5857f8c0cfc38747815be3d3",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "videos/observation.images.exterior_image_2_left/chunk-000/file-000.mp4",
+          "bytes": 175958000,
+          "sha256": "92d4ed033f667ba871ef742338be1a2ebcd3405aa4121b7441afcf2d657f62da",
+          "hash_source": "upstream_lfs"
+        },
+        {
+          "path": "videos/observation.images.wrist_image_left/chunk-000/file-000.mp4",
+          "bytes": 110307437,
+          "sha256": "ca8e4e013dbfd46b5a6c89df299aa806385e1ccd7733d88057a331085ab663bf",
+          "hash_source": "upstream_lfs"
+        }
+      ]
+    }
+  ]
+}
